@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "82348920729",
+    "project_id": "blink-50443",
+    "storage_bucket": "blink-50443.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:82348920729:android:442218c0a95c6f80420d08",
+        "android_client_info": {
+          "package_name": "com.blink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXdOth7-wI_Zc8sn_RUdQNtNq3lKBl9Zs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

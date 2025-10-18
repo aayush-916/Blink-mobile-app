@@ -1,5 +1,8 @@
+// Filename: android/app/src/main/java/com/blink/MainActivity.kt
+
 package com.blink
 
+import android.os.Bundle // <-- ADD THIS IMPORT
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
 import com.facebook.react.defaults.DefaultNewArchitectureEntryPoint.fabricEnabled
@@ -12,6 +15,12 @@ class MainActivity : ReactActivity() {
    * rendering of the component.
    */
   override fun getMainComponentName(): String = "blink"
+
+  // --- ADD THIS METHOD ---
+  override fun onCreate(savedInstanceState: Bundle?) {
+    super.onCreate(null)
+  }
+  // -----------------------
 
   /**
    * Returns the instance of the [ReactActivityDelegate]. We use [DefaultReactActivityDelegate]
